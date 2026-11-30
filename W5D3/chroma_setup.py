@@ -54,10 +54,12 @@ texts = [d[0] for d in documents]
 metas = [{"category": d[1]} for d in documents]
 
 
-# 4. Embedding helper
+# 4. Embedding helper (nomic-embed-text needs a prefix)
 def embed(text: str) -> list[float]:
     try:
-        return ollama.embeddings(model="nomic-embed-text", prompt=text)["embedding"]
+        return ollama.embeddings(
+            model="nomic-embed-text", prompt="search_document: " + text
+        )["embedding"]
     except Exception as e:
         raise RuntimeError(f"Embedding failed for '{text[:30]}...': {e}")
 
