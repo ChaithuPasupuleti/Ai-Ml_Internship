@@ -3,4 +3,4 @@ __pycache__/
 mlruns/
 mlartifacts*/
 mlflow*.db
-.pytest_cache/
+W5D3/data/
