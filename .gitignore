@@ -4,3 +4,4 @@ mlruns/
 mlartifacts*/
 mlflow*.db
 W5D3/data/
+W5D4/chroma_db/
