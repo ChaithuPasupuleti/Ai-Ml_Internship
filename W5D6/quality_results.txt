@@ -1,0 +1,42 @@
+Q: What is a token and roughly how many characters is it?
+
+ORIGINAL:
+A token is the basic unit that a large language model reads and writes, and it is roughly four characters long.
+
+COMPRESSED:
+A token is a basic unit of text in a language model, and it's roughly equivalent to a single character, but can be up to four characters in some cases, depending on the language.
+
+============================================================
+
+Q: Name the five techniques for reducing LLM cost.
+
+ORIGINAL:
+The five techniques for reducing LLM cost are:
+
+1. Prompt compression
+2. Prompt caching
+3. Semantic caching
+4. Model routing
+5. Batching and streaming
+
+COMPRESSED:
+The five techniques for reducing LLM cost are:
+
+1. Prompt Compression
+2. Model Routing
+3. Batching and Streaming
+4. Semantic Caching
+5. Caching and Compression
+
+============================================================
+
+Q: How does a semantic cache decide to return a stored answer?
+
+ORIGINAL:
+A semantic cache stores the embedding of each question together with its answer and compares it with the stored ones using cosine similarity. If the similarity is above a chosen threshold, such as 92% or 95%, the stored answer is returned immediately without calling the model at all.
+
+COMPRESSED:
+A semantic cache decides to return a stored answer by comparing the incoming question's embedding with the stored ones using cosine similarity. If a match is found with high similarity, the cached answer is returned immediately.
+
+============================================================
+
