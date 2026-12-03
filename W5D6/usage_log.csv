@@ -1,0 +1,6 @@
+time,question,input_tokens,output_tokens,gpt4o_inr,gpt4o_mini_inr
+2026-12-03T14:57:58,What is a token?,30,320,0.4703,0.0187
+2026-12-03T14:58:31,What is a context window?,31,268,0.3966,0.0157
+2026-12-03T14:58:57,What is RAG?,30,211,0.3149,0.0125
+2026-12-03T14:59:49,What is semantic caching?,30,430,0.627,0.0249
+2026-12-03T15:00:45,Why are output tokens costly?,31,439,0.6403,0.0255
