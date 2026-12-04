@@ -1,0 +1,11 @@
+Task 2: LLMLingua compression (rate=0.4)
+Original tokens: 1788
+Compressed tokens: 656
+Saving: about 63%
+
+Quality comparison (llama3.2:3b, 3 questions):
+Q1 token definition: compressed answer less accurate
+Q2 five techniques: compressed answer missed one technique and added a vague one
+Q3 semantic cache: both answers correct
+
+Conclusion: big cost saving, but some details were lost. A higher rate (for example 0.6) may keep more quality.
