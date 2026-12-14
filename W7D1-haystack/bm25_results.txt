@@ -1,0 +1,121 @@
+﻿Documents stored: 371
+
+============================================================
+QUESTION: What is the Transformer architecture?
+
+  Result 1 (score: 8.95) from bert.pdf
+  et al., 2014). 3 BERT We introduce BERT and its detailed implementa- tion in this section. There are two steps in our framework: pre-training and ∩¼üne-
+
+  Result 2 (score: 8.78) from attention_is_all_you_need.pdf
+  mechanism relating different positions of a single sequence in order to compute a representation of the sequence. Self-attention has been used success
+
+  Result 3 (score: 8.19) from attention_is_all_you_need.pdf
+  auto-regressive [10], consuming the previously generated symbols as additional input when generating the next. 2Figure 1: The Transformer - model arc
+
+============================================================
+QUESTION: What is self-attention?
+
+  Result 1 (score: 13.24) from attention_is_all_you_need.pdf
+  anaphora resolution. Top: Full attentions for head 5. Bottom: Isolated attentions from just the word ΓÇÿitsΓÇÖ for attention heads 5 and 6. Note that the 
+
+  Result 2 (score: 11.98) from attention_is_all_you_need.pdf
+  Koo, Petrov, Sutskever, and Hinton. Grammar as a foreign language. In Advances in Neural Information Processing Systems, 2015. [38] Yonghui Wu, Mike S
+
+  Result 3 (score: 9.89) from attention_is_all_you_need.pdf
+  i Γêê Rdmodel├ùdk , W K i Γêê Rdmodel├ùdk , W V i Γêê Rdmodel├ùdv and W O Γêê Rhdv ├ùdmodel . In this work we employ h = 8 parallel attention layers, or heads. Fo
+
+============================================================
+QUESTION: How does multi-head attention work?
+
+  Result 1 (score: 15.59) from attention_is_all_you_need.pdf
+  i Γêê Rdmodel├ùdk , W K i Γêê Rdmodel├ùdk , W V i Γêê Rdmodel├ùdv and W O Γêê Rhdv ├ùdmodel . In this work we employ h = 8 parallel attention layers, or heads. Fo
+
+  Result 2 (score: 14.05) from attention_is_all_you_need.pdf
+  counteract this effect, we scale the dot products by 1ΓêÜdk . 3.2.2 Multi-Head Attention Instead of performing a single attention function with dmodel-d
+
+  Result 3 (score: 13.69) from attention_is_all_you_need.pdf
+  show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited trai
+
+============================================================
+QUESTION: How does BERT use masked language modeling?
+
+  Result 1 (score: 14.96) from bert.pdf
+  on 1M steps compared to 500k steps. 2. Question: Does MLM pre-training converge slower than LTR pre-training, since only 15% of words are predicted in
+
+  Result 2 (score: 12.86) from bert.pdf
+  auto-encoders (Vincent et al., 2008), we only predict the masked words rather than recon- structing the entire input. Although this allows us to obtai
+
+  Result 3 (score: 12.40) from bert.pdf
+  in OpenAI GPT, the authors use a left-to- right architecture, where every token can only at- tend to previous tokens in the self-attention layers of t
+
+============================================================
+QUESTION: What is the next sentence prediction task in BERT?
+
+  Result 1 (score: 17.21) from bert.pdf
+  E1 E2 EN... T1 T2 TN... E1 E2 EN... T1 T2 TN... E1 E2 EN... Figure 3: Differences in pre-training model architectures. BERT uses a bidirectional Trans
+
+  Result 2 (score: 16.28) from bert.pdf
+  is normalized with a softmax layer. We ∩¼üne-tune the model for 3 epochs with a learning rate of 2e-5 and a batch size of 16. Re- sults are presented in
+
+  Result 3 (score: 15.01) from bert.pdf
+  in OpenAI GPT, the authors use a left-to- right architecture, where every token can only at- tend to previous tokens in the self-attention layers of t
+
+============================================================
+QUESTION: What is retrieval-augmented generation?
+
+  Result 1 (score: 13.60) from rag.pdf
+  Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks Patrick LewisΓÇáΓÇí, Ethan PerezΓïå, Aleksandra PiktusΓÇá, Fabio PetroniΓÇá, Vladimir Karpukhin
+
+  Result 2 (score: 11.54) from rag.pdf
+  Apr 2021The	Divine Comedy	(x) q Query Encoder q(x) MIPS p╬╕ Generator┬áp╬╕ (Parametric) Margin- alize This	14th	century	work is	divided	into	3 sections:
+
+  Result 3 (score: 10.75) from rag.pdf
+  Hashimoto, Yonatan Oren, and Percy Liang. Generating sentences by editing prototypes. Transactions of the Association for Computational Linguistics, 6
+
+============================================================
+QUESTION: How many parameters does GPT-3 have?
+
+  Result 1 (score: 11.86) from bert.pdf
+  on 1M steps compared to 500k steps. 2. Question: Does MLM pre-training converge slower than LTR pre-training, since only 15% of words are predicted in
+
+  Result 2 (score: 11.29) from gpt3.pdf
+  a better sense of GPT-3ΓÇÖs limitations and strengths at text synthesis. Within the domain of discrete language tasks, we have noticed informally that G
+
+  Result 3 (score: 10.91) from bert.pdf
+  it is rea- sonable to simply run an exhaustive search over the above parameters and choose the model that performs best on the development set. A.4 Co
+
+============================================================
+QUESTION: What is few-shot learning in GPT-3?
+
+  Result 1 (score: 14.31) from gpt3.pdf
+  how humans perform tasks ΓÇô for example, in the translation example in Figure 2.1, a human would likely know what to do from just the text instruction.
+
+  Result 2 (score: 13.04) from gpt3.pdf
+  of language models. 3.9.1 Arithmetic To test GPT-3ΓÇÖs ability to perform simple arithmetic operations without task-speci∩¼üc training, we developed a sma
+
+  Result 3 (score: 12.96) from gpt3.pdf
+  a general task such as QA, to learning a skill entirely de novo. Where GPT-3 is on this spectrum may also vary from task to task. Synthetic tasks such
+
+============================================================
+QUESTION: What is a residual learning framework?
+
+  Result 1 (score: 12.04) from resnet.pdf
+  Deep Residual Learning for Image Recognition Kaiming He Xiangyu Zhang Shaoqing Ren Jian Sun Microsoft Research {kahe, v-xiangz, v-shren, jiansun}@micr
+
+  Result 2 (score: 11.61) from resnet.pdf
+  of this constructed solution indicates that a deeper model should produce no higher training error than its shallower counterpart. But experiments sho
+
+  Result 3 (score: 8.04) from resnet.pdf
+  with gating functions [15]. These gates are data-dependent and have parameters, in contrast to our identity shortcuts that are parameter-free. When a 
+
+============================================================
+QUESTION: What is the degradation problem in deep networks?
+
+  Result 1 (score: 17.51) from resnet.pdf
+  a question arises: Is learning better networks as easy as stacking more layers? An obstacle to answering this question was the notorious problem of va
+
+  Result 2 (score: 14.32) from resnet.pdf
+  with ΓÇ£shortcut connectionsΓÇ¥ (Fig. 2). Shortcut connections [2, 34, 49] are those skipping one or more layers. In our case, the shortcut connections si
+
+  Result 3 (score: 13.59) from resnet.pdf
+  with BN. So neither forward nor backward signals vanish. In fact, the 34-layer plain net is still able to achieve compet- itive accuracy (Table 3), su
