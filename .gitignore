@@ -6,5 +6,4 @@ mlflow*.db
 W5D3/data/
 W5D4/chroma_db/
 W7D1-haystack/data/ 
-End
 W7D2-haystack/data/
