@@ -1,0 +1,1 @@
+Ollama is a tool for running large language models locally on your own computer. It supports models such as llama3.2 and qwen2.5. Ollama exposes a local API on port 11434. Running models locally keeps data private and avoids cloud costs.

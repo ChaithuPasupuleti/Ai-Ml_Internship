@@ -1,0 +1,1 @@
+Git is a distributed version control system created by Linus Torvalds in 2005. Developers use branches to work on features separately. A pull request asks the team to review and merge a branch into main. Common commands are commit, push, pull and checkout.

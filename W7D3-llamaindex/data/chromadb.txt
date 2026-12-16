@@ -1,0 +1,1 @@
+ChromaDB is an open-source vector database designed for AI applications. It stores embeddings and lets you search them by similarity. Chroma supports metadata filtering and persistent storage on disk. It is commonly used for retrieval augmented generation.

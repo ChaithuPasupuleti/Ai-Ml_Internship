@@ -1,0 +1,1 @@
+Retrieval Augmented Generation, or RAG, combines a retriever with a language model. First, relevant document chunks are retrieved for a question. Then the language model uses those chunks as context to write a grounded answer. RAG reduces hallucinations and lets models use private data.

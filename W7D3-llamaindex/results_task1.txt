@@ -1,0 +1,49 @@
+Q1: Who created Python and when was it released?
+Answer: Guido van Rossum created Python and it was first released in 1991.
+Sources: git.txt, python.txt
+Latency: 58.70s
+
+Q2: Name three popular Python libraries.
+Answer: NumPy, Pandas, and Flask are three popular Python libraries.
+Sources: ollama.txt, python.txt
+Latency: 11.44s
+
+Q3: What is Ollama used for?
+Answer: Ollama is used for running large language models locally on your own computer. It supports models like llama3.2 and qwen2.5, and exposes a local API on port 11434. Running models locally helps keep data private and prevents cloud costs.
+Sources: chromadb.txt, ollama.txt
+Latency: 18.47s
+
+Q4: Which port does the Ollama API use?
+Answer: The Ollama API uses port 11434.
+Sources: chromadb.txt, ollama.txt
+Latency: 5.25s
+
+Q5: What is ChromaDB?
+Answer: ChromaDB is an open-source vector database designed for AI applications. It stores embeddings and allows searching them by similarity. Chroma supports metadata filtering and persistent storage on disk. It is commonly used for retrieval augmented generation.
+Sources: chromadb.txt, rag.txt
+Latency: 12.02s
+
+Q6: Does ChromaDB support metadata filtering?
+Answer: Yes, ChromaDB supports metadata filtering.
+Sources: chromadb.txt, rag.txt
+Latency: 4.23s
+
+Q7: What does RAG stand for?
+Answer: RAG stands for Retrieval-Augmented Generation.
+Sources: chromadb.txt, rag.txt
+Latency: 9.18s
+
+Q8: How does RAG reduce hallucinations?
+Answer: RAG reduces hallucinations by using relevant document chunks as context for a language model to generate answers. This approach ensures that the language model is grounded in accurate, relevant information, thereby minimizing the likelihood of incorrect or irrelevant outputs, or "hallucinations. "
+Sources: chromadb.txt, rag.txt
+Latency: 9.68s
+
+Q9: Who created Git and in what year?
+Answer: Git was created by Linus Torvalds in 2005.
+Sources: git.txt, python.txt
+Latency: 10.86s
+
+Q10: What is a pull request?
+Answer: A pull request is a mechanism used in Git, a version control system, to ask a team to review and merge a branch into the main branch. Developers often use branches to work on new features separately, and a pull request formalizes the request to integrate their changes into the main codebase.
+Sources: git.txt, rag.txt
+Latency: 14.92s
