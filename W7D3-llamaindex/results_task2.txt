@@ -1,0 +1,63 @@
+Q1: Who created Python and when was it released?
+Answer: Guido van Rossum created Python and it was first released in 1991.
+Sources: git.txt, python.txt
+Latency: 32.89s
+
+Q2: Name three popular Python libraries.
+Answer: NumPy, Pandas, and Flask are three popular Python libraries.
+Sources: ollama.txt, python.txt
+Latency: 9.83s
+
+Q3: What is Ollama used for?
+Answer: Ollama is used for running large language models locally on your own computer, specifically supporting models like llama3.2 and qwen2.5. It exposes a local API on port 11434, and using it locally helps maintain data privacy and can save on cloud costs.
+Sources: chromadb.txt, ollama.txt
+Latency: 19.12s
+
+Q4: Which port does the Ollama API use?
+Answer: The Ollama API uses port 11434.
+Sources: chromadb.txt, ollama.txt
+Latency: 5.62s
+
+Q5: What is ChromaDB?
+Answer: ChromaDB is an open-source vector database utilized in AI applications. It stores embeddings and allows for similarity-based searching. ChromaDB supports metadata filtering and persistent storage on disk. Commonly applied in retrieval augmented generation, it helps improve accuracy by focusing on relevant documents for answering queries.
+Sources: chromadb.txt, rag.txt
+Latency: 20.74s
+
+Q6: Does ChromaDB support metadata filtering?
+Answer: Yes, ChromaDB supports metadata filtering.
+Sources: chromadb.txt, rag.txt
+Latency: 4.68s
+
+Q7: What does RAG stand for?
+Answer: RAG stands for Retrieval Augmented Generation.
+Sources: chromadb.txt, rag.txt
+Latency: 11.41s
+
+Q8: How does RAG reduce hallucinations?
+Answer: RAG reduces hallucinations by providing a language model with relevant document chunks as context. This contextual information helps the model to generate more accurate and grounded responses, reducing the likelihood of it producing incorrect or nonsensical answers.
+Sources: chromadb.txt, rag.txt
+Latency: 9.54s
+
+Q9: Who created Git and in what year?
+Answer: Git was created by Linus Torvalds in 2005.
+Sources: git.txt, python.txt
+Latency: 16.31s
+
+Q10: What is a pull request?
+Answer: A pull request is a process where a developer asks the team to review and merge a branch into the main. This typically happens in development environments using branches for feature work.
+Sources: git.txt, rag.txt
+Latency: 12.57s
+
+=== Latency comparison (seconds) ===
+Query    In-memory    ChromaDB
+Q1           58.70       32.89
+Q2           11.44        9.83
+Q3           18.47       19.12
+Q4            5.25        5.62
+Q5           12.02       20.74
+Q6            4.23        4.68
+Q7            9.18       11.41
+Q8            9.68        9.54
+Q9           10.86       16.31
+Q10          14.92       12.57
+Avg          15.47       14.27
