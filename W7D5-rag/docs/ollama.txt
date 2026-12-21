@@ -1,0 +1,1 @@
+Ollama runs large language models on your own computer. It supports models like llama3.2 and qwen2.5. Running models locally keeps data private and works without internet.
