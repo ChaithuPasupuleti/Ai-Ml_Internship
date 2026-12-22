@@ -30,6 +30,6 @@ jobs:
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
+          password: ${{ secrets.GHCR_TOKEN }}
       - name: Push image
         run: docker push ghcr.io/chaithupasupuleti/iris-api-w8:latest
