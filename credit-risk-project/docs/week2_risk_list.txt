@@ -1,0 +1,24 @@
+Risks and open questions: FinWise Lending
+
+Risks
+1. Small dataset: only 1000 loan applications, so the model may
+   overfit. Mitigation: simple models, cross-validation.
+2. Class imbalance: about 24% defaults. Mitigation: stratified
+   split, check AUC and recall, not accuracy alone.
+3. Bias: gender is only in finwise_credit_risk_features.csv, not
+   in the loan applications file. Mitigation: audit using that file.
+4. Explainability: SHAP can mislead if features are correlated
+   (e.g. income, loan amount, DTI ratio). Mitigation: review
+   feature importance with the mentor.
+5. Performance: API must handle 50 concurrent requests.
+   Mitigation: load the model once at startup, load test early.
+6. Environment: Python 3.14 on my laptop, but 3.11 recommended
+   for library compatibility. Mitigation: use a virtual environment.
+7. Data access: data pack links showed a 404 error at first.
+   Ticket raised with the team.
+
+Open questions for mentor
+1. Should the model use loan_applications.csv (default_flag) or
+   credit_risk_features.csv (approved) as the main dataset?
+2. Is the fraud transactions file in scope for this project?
+3. Which age groups and gender categories should the bias audit report?
