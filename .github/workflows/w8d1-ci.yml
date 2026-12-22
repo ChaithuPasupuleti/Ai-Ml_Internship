@@ -1,0 +1,35 @@
+name: W8D1 ML API CI
+
+on:
+  push:
+    branches: [feat/aiml-W8-chaithanya]
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: W8D1-mlops
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt ruff pytest httpx
+      - name: Lint
+        run: ruff check .
+      - name: Test
+        run: pytest
+      - name: Build image
+        run: docker build -t ghcr.io/chaithupasupuleti/iris-api:latest .
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Push image
+        run: docker push ghcr.io/chaithupasupuleti/iris-api:latest
