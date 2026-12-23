@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What are the main challenges in evaluating Retrieval Augmented Generation (RAG) architectures?",
+    "answer": "Evaluating RAG architectures is challenging because there are several dimensions to consider, including the ability of the retrieval system to identify relevant and focused context passages, and the ability of the LLM to exploit such passages."
+  },
+  {
+    "question": "What are some factors that can affect the overall performance of retrieval-augmented strategies?",
+    "answer": "The overall performance of retrieval-augmented strategies can be affected by the retrieval model, the considered corpus, the language model (LM), or the prompt formulation, among others. This means that these factors need to be carefully tuned for optimal performance."
+  },
+  {
+    "question": "What method does Azaria and Mitchell (2023) propose to validate model-generated answers?",
+    "answer": "Azaria and Mitchell (2023) propose to train a model to distinguish between true and false answers by treating the validation process as a multiple-choice question, where the model is asked whether the generated answer is true or false."
+  },
+  {
+    "question": "What method do BERTScore and MoverScore use to compare the similarity between a generated answer and reference answers?",
+    "answer": "BERTScore (Zhang et al., 2020) and MoverScore (Zhao et al., 2019) use contextualised embeddings produced by a pre-trained BERT model to compare the similarity between the generated answer and the reference answers."
+  },
+  {
+    "question": "What is the purpose of the prompt provided in the text?",
+    "answer": "The prompt is used to create statements from each sentence in a given answer, and to determine if these statements can be inferred from the context using a verification function."
+  },
+  {
+    "question": "What is the purpose of the LLM's extraction of relevant sentences from the provided context?",
+    "answer": "The purpose of the LLM's extraction of relevant sentences from the provided context is to help answer the given question. It extracts a subset of sentences from the context that are crucial to answer the question, based on the provided prompt."
+  },
+  {
+    "question": "What percentage of cases did the annotators agree on faithfulness between the two answers provided?",
+    "answer": "The annotators agreed in around 95% of cases regarding faithfulness."
+  },
+  {
+    "question": "What is the name of the metric used for evaluating answer relevance in the text?",
+    "answer": "Answer Relevancy"
+  },
+  {
+    "question": "Who are the authors of the paper 'Gptscore: Evaluate as you desire'?",
+    "answer": "The authors of the paper 'Gptscore: Evaluate as you desire' are Jinlan Fu, See-Kiong Ng, Zhengbao Jiang, and Pengfei Liu."
+  },
+  {
+    "question": "What are the main topics covered in the papers presented at NeurIPS 2020?",
+    "answer": "The main topic covered in the paper presented at NeurIPS 2020 is 'Retrieval-augmented generation for knowledge-intensive NLP tasks' by Patrick S. H. Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich K\u00fcttler, Mike Lewis, Wen-tau Yih, Tim Rockt\u00e4schel, Sebastian Riedel, and Douwe Kiela."
+  }
+]
