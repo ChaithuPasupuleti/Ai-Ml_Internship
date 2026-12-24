@@ -1,0 +1,4 @@
+haystack-ai==3.6.0
+pypdf
+fastapi
+uvicorn
