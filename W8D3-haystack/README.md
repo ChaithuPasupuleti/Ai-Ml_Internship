@@ -86,4 +86,14 @@ Manual check of 10 answers: 4 correct, 1 partial, 5 wrong.
 - Correct: multi-head attention, masked language modeling, residual learning, degradation problem.
 - Partial: retrieval-augmented generation (answered only "RAG").
 - Wrong: Transformer architecture, self-attention (returned `<pad>` tokens), next sentence prediction, GPT-3 parameters, few-shot learning.
-- Some wrong answers had high scores (about 0.7), so the score alone is not reliable.
+- Some wrong answers had high scores (about 0.7), so the score alone is not reliable.  
+
+## Deployment (Railway)
+
+Live docs: https://ai-mlinternship-production.up.railway.app/docs
+
+- API: `api.py` (FastAPI, BM25 only, to keep the deployment light)
+- Root directory: `/W8D3-haystack`
+- Start command: `uvicorn api:app --host 0.0.0.0 --port $PORT`
+- The 5 PDFs are downloaded from arXiv at startup
+- Evidence: `api_output.png` (local), `railway_output.png` (deployed)
