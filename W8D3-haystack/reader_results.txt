@@ -1,0 +1,41 @@
+Q: What is the Transformer architecture?
+A: multi-layer bidirectional Transformer en-
+coder  (score 0.70, from bert.pdf)
+
+Q: What is self-attention?
+A: <pad>
+<pad>
+<pad>
+<pad>
+<pad>
+<pad>  (score 0.68, from attention_is_all_you_need.pdf)
+
+Q: How does multi-head attention work?
+A: allows the model to jointly attend to information from different representation
+subspaces at different positions  (score 0.79, from attention_is_all_you_need.pdf)
+
+Q: How does BERT use masked language modeling?
+A: randomly masks some of
+the tokens from the input  (score 0.70, from bert.pdf)
+
+Q: What is the next sentence prediction task in BERT?
+A: Bidirectional
+Encoder Representations from Transformers  (score 0.71, from bert.pdf)
+
+Q: What is retrieval-augmented generation?
+A: RAG  (score 0.77, from rag.pdf)
+
+Q: How many parameters does GPT-3 have?
+A: bidirectional
+architectures or other training objectives  (score 0.39, from gpt3.pdf)
+
+Q: What is few-shot learning in GPT-3?
+A: Batch Size Learning Rate  (score 0.49, from gpt3.pdf)
+
+Q: What is a residual learning framework?
+A: to ease the training
+of networks that are substantially deeper than those used
+previously  (score 0.74, from resnet.pdf)
+
+Q: What is the degradation problem in deep networks?
+A: accuracy gets saturated  (score 0.69, from resnet.pdf)

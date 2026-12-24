@@ -1,4 +1,4 @@
-# W7D2: Haystack Retrieval — BM25 & Dense Retrieval
+# W8D3: Haystack Retrieval and Reader 
 
 Compares BM25 (keyword) retrieval with dense (embedding) retrieval on 5 PDF papers using Haystack.
 
@@ -38,8 +38,14 @@ PyPDFToDocument → DocumentCleaner → DocumentSplitter (200 words, 20 overlap)
 ## How to run
 
 ```
-python W7D2-haystack\indexing_dense.py
-python W7D2-haystack\compare_retrieval.py
+python W8D3-haystack\indexing_dense.py
+python W8D3-haystack\compare_retrieval.py 
+python W8D3-haystack\reader.py
+
+
+| `reader.py` | BM25 retrieval + extractive Reader |
+| `reader_results.txt` | Reader answers |
+| `reader_output.png` | Reader screenshot |
 ```
 
 ## Evaluation method
@@ -68,4 +74,16 @@ Each of the 10 questions has one expected source PDF. Precision@3 = how many of 
 - BM25 struggled on "How many parameters does GPT-3 have?" (1/3). It matched common words like "parameters" in BERT chunks, while dense retrieval understood the question meaning and found the GPT-3 chunks.
 - BM25 did better on "What is self-attention?" (3/3 vs 2/3). The exact keyword "self-attention" appears often in the Transformer paper, but dense also returned a BERT chunk about self-attention heads.
 - Both methods did equally well on questions with distinctive keywords (BERT, ResNet, RAG).
-- Limitation: precision here only checks the source PDF, not whether the chunk really answers the question. A manual check of chunk content is still needed.
+- Limitation: precision here only checks the source PDF, not whether the chunk really answers the question. A manual check of chunk content is still needed.  
+
+
+## Reader
+
+Pipeline: BM25 retriever (top 3) → TransformersExtractiveReader (`deepset/roberta-base-squad2-distilled`). Extra package: `transformers-haystack`. Retrieval code is reused from W7D2.
+
+Manual check of 10 answers: 4 correct, 1 partial, 5 wrong.
+
+- Correct: multi-head attention, masked language modeling, residual learning, degradation problem.
+- Partial: retrieval-augmented generation (answered only "RAG").
+- Wrong: Transformer architecture, self-attention (returned `<pad>` tokens), next sentence prediction, GPT-3 parameters, few-shot learning.
+- Some wrong answers had high scores (about 0.7), so the score alone is not reliable.
