@@ -1,3 +1,0 @@
-model,AUC,Gini
-Logistic Regression (baseline),0.866,0.732
-XGBoost (draft),0.877,0.753
