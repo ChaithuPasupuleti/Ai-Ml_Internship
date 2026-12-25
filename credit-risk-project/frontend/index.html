@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: sans-serif; max-width: 600px; margin: 40px auto">
+<div id="root"></div>
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script>
+const h = React.createElement;
+const results = [
+  ["Logistic Regression", 0.863],
+  ["XGBoost", 0.840],
+  ["XGBoost (tuned)", 0.839],
+];
+
+function App() {
+  return h("div", null,
+    h("h2", null, "FinWise Week 4: Test Gini (target 0.45)"),
+    results.map(([name, gini]) =>
+      h("div", { key: name, style: { marginBottom: 16 } },
+        h("div", null, name + ": " + gini.toFixed(3) + (gini >= 0.45 ? " (Pass)" : " (Fail)")),
+        h("div", { style: { width: gini * 100 + "%", height: 14, background: "teal" } })
+      )
+    ),
+    h("p", null, "Tuned XGBoost caught 30 of 48 defaulters, missed 18 and raised 7 false alarms.")
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(h(App));
+</script>
+</body>
+</html>

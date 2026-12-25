@@ -25,7 +25,7 @@ for name, model in models.items():
     auc = roc_auc_score(y_test, model.predict_proba(X_test)[:, 1])
     print(name, "- Test AUC:", round(auc, 3), "Gini:", round(2 * auc - 1, 3))  
 
-    from sklearn.model_selection import GridSearchCV
+from sklearn.model_selection import GridSearchCV
 from sklearn.metrics import confusion_matrix
 
 grid = GridSearchCV(
