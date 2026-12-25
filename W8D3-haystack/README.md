@@ -96,4 +96,14 @@ Live docs: https://ai-mlinternship-production.up.railway.app/docs
 - Root directory: `/W8D3-haystack`
 - Start command: `uvicorn api:app --host 0.0.0.0 --port $PORT`
 - The 5 PDFs are downloaded from arXiv at startup
-- Evidence: `api_output.png` (local), `railway_output.png` (deployed)
+- Evidence: `api_output.png` (local), `railway_output.png` (deployed)  
+
+## Testing
+Run: `python -m pytest W8D3-haystack/test_api.py -v`
+
+4 tests cover the health check, search results, a missing query and an empty query.
+
+## Code review
+- Added a minimum query length to reject empty searches.
+- Added a 30-second timeout to the PDF downloads.
+- CIA review is pending because the tool was not working.
