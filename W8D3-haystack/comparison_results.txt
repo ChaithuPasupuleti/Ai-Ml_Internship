@@ -1,0 +1,103 @@
+============================================================
+QUESTION: What is the Transformer architecture?   (expected: attention_is_all_you_need.pdf)
+BM25  precision@3: 2/3
+  1. [bert.pdf] '2014).\n3 BERT\nWe introduce BERT and its detailed implementa-\ntion in this section. There are two steps in our\nframework:'
+  2. [attention_is_all_you_need.pdf] 'mechanism relating different positions\nof a single sequence in order to compute a representation of the sequence. Self-a'
+  3. [attention_is_all_you_need.pdf] 'auto-regressive\n[10], consuming the previously generated symbols as additional input when generating the next.\n2\x0cFigure '
+DENSE precision@3: 3/3
+  1. [attention_is_all_you_need.pdf] '+ RL [38] 24.6 39.92 2.3 · 1019 1.4 · 1020\nConvS2S [9] 25.16 40.46 9.6 · 1018 1.5 · 1020\nMoE [32] 26.03 40.56 2.0 · 1019'
+  2. [attention_is_all_you_need.pdf] 'show that the Transformer generalizes well to\nother tasks by applying it successfully to English constituency parsing bo'
+  3. [attention_is_all_you_need.pdf] 'matrices W Q i ∈ Rdmodel×dk , W K i ∈ Rdmodel×dk , W V i ∈ Rdmodel×dv\nand W O ∈ Rhdv ×dmodel .\nIn this work we employ h '
+============================================================
+QUESTION: What is self-attention?   (expected: attention_is_all_you_need.pdf)
+BM25  precision@3: 3/3
+  1. [attention_is_all_you_need.pdf] 'apparently involved in anaphora resolution. Top:\nFull attentions for head 5. Bottom: Isolated attentions from just the w'
+  2. [attention_is_all_you_need.pdf] 'Vinyals & Kaiser, Koo, Petrov, Sutskever, and Hinton. Grammar as a foreign language. In\nAdvances in Neural Information P'
+  3. [attention_is_all_you_need.pdf] 'matrices W Q i ∈ Rdmodel×dk , W K i ∈ Rdmodel×dk , W V i ∈ Rdmodel×dv\nand W O ∈ Rhdv ×dmodel .\nIn this work we employ h '
+DENSE precision@3: 2/3
+  1. [attention_is_all_you_need.pdf] 'matrices W Q i ∈ Rdmodel×dk , W K i ∈ Rdmodel×dk , W V i ∈ Rdmodel×dv\nand W O ∈ Rhdv ×dmodel .\nIn this work we employ h '
+  2. [bert.pdf] 'we denote the number of layers\n(i.e., Transformer blocks) as L, the hidden size as\nH, and the number of self-attention h'
+  3. [attention_is_all_you_need.pdf] 'encoder stack. Similar to the encoder, we employ residual connections\naround each of the sub-layers, followed by layer n'
+============================================================
+QUESTION: How does multi-head attention work?   (expected: attention_is_all_you_need.pdf)
+BM25  precision@3: 3/3
+  1. [attention_is_all_you_need.pdf] 'matrices W Q i ∈ Rdmodel×dk , W K i ∈ Rdmodel×dk , W V i ∈ Rdmodel×dv\nand W O ∈ Rhdv ×dmodel .\nIn this work we employ h '
+  2. [attention_is_all_you_need.pdf] 'To counteract this effect, we scale the dot products by 1√dk .\n3.2.2 Multi-Head Attention\nInstead of performing a single'
+  3. [attention_is_all_you_need.pdf] 'show that the Transformer generalizes well to\nother tasks by applying it successfully to English constituency parsing bo'
+DENSE precision@3: 3/3
+  1. [attention_is_all_you_need.pdf] 'matrices W Q i ∈ Rdmodel×dk , W K i ∈ Rdmodel×dk , W V i ∈ Rdmodel×dv\nand W O ∈ Rhdv ×dmodel .\nIn this work we employ h '
+  2. [attention_is_all_you_need.pdf] 'To counteract this effect, we scale the dot products by 1√dk .\n3.2.2 Multi-Head Attention\nInstead of performing a single'
+  3. [attention_is_all_you_need.pdf] 'apparently involved in anaphora resolution. Top:\nFull attentions for head 5. Bottom: Isolated attentions from just the w'
+============================================================
+QUESTION: How does BERT use masked language modeling?   (expected: bert.pdf)
+BM25  precision@3: 3/3
+  1. [bert.pdf] '1M steps compared to 500k steps.\n2. Question: Does MLM pre-training converge\nslower than LTR pre-training, since only 15'
+  2. [bert.pdf] 'et al., 2008), we\nonly predict the masked words rather than recon-\nstructing the entire input.\nAlthough this allows us t'
+  3. [bert.pdf] 'in OpenAI GPT, the authors use a left-to-\nright architecture, where every token can only at-\ntend to previous tokens in '
+DENSE precision@3: 3/3
+  1. [bert.pdf] 'the word with the\n[MASK] token, e.g., my dog is hairy →\nmy dog is [MASK]\n• 10% of the time: Replace the word with a\nrand'
+  2. [bert.pdf] 'et al., 2008), we\nonly predict the masked words rather than recon-\nstructing the entire input.\nAlthough this allows us t'
+  3. [bert.pdf] '1M steps compared to 500k steps.\n2. Question: Does MLM pre-training converge\nslower than LTR pre-training, since only 15'
+============================================================
+QUESTION: What is the next sentence prediction task in BERT?   (expected: bert.pdf)
+BM25  precision@3: 3/3
+  1. [bert.pdf] 'E2 EN... T1 T2 TN... E1 E2 EN... T1 T2 TN... E1 E2 EN...\nFigure 3: Differences in pre-training model architectures. BERT'
+  2. [bert.pdf] 'normalized with a softmax layer.\nWe ﬁne-tune the model for 3 epochs with a\nlearning rate of 2e-5 and a batch size of 16.'
+  3. [bert.pdf] 'in OpenAI GPT, the authors use a left-to-\nright architecture, where every token can only at-\ntend to previous tokens in '
+DENSE precision@3: 3/3
+  1. [bert.pdf] 'E2 EN... T1 T2 TN... E1 E2 EN... T1 T2 TN... E1 E2 EN...\nFigure 3: Differences in pre-training model architectures. BERT'
+  2. [bert.pdf] 'BERT and ﬁne-\ntune all the parameters end-to-end. At the in-\nput, sentence A and sentence B from pre-training\nare analog'
+  3. [bert.pdf] 'et al., 2008), we\nonly predict the masked words rather than recon-\nstructing the entire input.\nAlthough this allows us t'
+============================================================
+QUESTION: What is retrieval-augmented generation?   (expected: rag.pdf)
+BM25  precision@3: 3/3
+  1. [rag.pdf] 'Retrieval-Augmented Generation for\nKnowledge-Intensive NLP Tasks\nPatrick Lewis†‡, Ethan Perez⋆,\nAleksandra Piktus†, Fabi'
+  2. [rag.pdf] 'Apr 2021\x0cThe\tDivine\nComedy\t(x) q\nQuery\nEncoder\nq(x)\nMIPS pθ\nGenerator\xa0pθ\n(Parametric)\nMargin-\nalize\nThis\t14th\tcentury\two'
+  3. [rag.pdf] 'Tung, Panupong Pasupat, and Ming-Wei Chang. REALM:\nRetrieval-augmented language model pre-training. ArXiv, abs/2002.0890'
+DENSE precision@3: 3/3
+  1. [rag.pdf] 'from a gold article\nin 71% of cases, and a gold article is present in the top 10 retrieved articles in 90% of cases.\n4.5'
+  2. [rag.pdf] 'a number of domains including\nMachine Translation [18, 22] and Semantic Parsing [21]. Our approach does have several dif'
+  3. [rag.pdf] 'closest number of parameters to our\nmodels is T5-large (770M parameters), which achieves a score of 28.9 EM on Natural Q'
+============================================================
+QUESTION: How many parameters does GPT-3 have?   (expected: gpt3.pdf)
+BM25  precision@3: 1/3
+  1. [bert.pdf] '1M steps compared to 500k steps.\n2. Question: Does MLM pre-training converge\nslower than LTR pre-training, since only 15'
+  2. [gpt3.pdf] 'better sense of\nGPT-3’s limitations and strengths at text synthesis. Within the domain of discrete language tasks, we ha'
+  3. [bert.pdf] 'is rea-\nsonable to simply run an exhaustive search over\nthe above parameters and choose the model that\nperforms best on '
+DENSE precision@3: 3/3
+  1. [gpt3.pdf] 'this section by explicitly deﬁning and contrasting the different settings\nthat we will be evaluating GPT-3 on or could i'
+  2. [gpt3.pdf] 'fraction increases, but\nthere is no apparent bias towards improved or degraded performance. This suggests that GPT-3 is '
+  3. [gpt3.pdf] '= 32 means that our model was shown 32 examples per task, for 256 examples total divided across the 8 tasks in\nSuperGLUE'
+============================================================
+QUESTION: What is few-shot learning in GPT-3?   (expected: gpt3.pdf)
+BM25  precision@3: 3/3
+  1. [gpt3.pdf] 'how humans perform tasks – for example, in the translation example\nin Figure 2.1, a human would likely know what to do f'
+  2. [gpt3.pdf] 'language models.\n3.9.1 Arithmetic\nTo test GPT-3’s ability to perform simple arithmetic operations without task-speciﬁc t'
+  3. [gpt3.pdf] 'general task such as QA, to learning a skill entirely de novo. Where GPT-3 is on\nthis spectrum may also vary from task t'
+DENSE precision@3: 3/3
+  1. [gpt3.pdf] 'vein might include learning the objective\nfunction from humans [ZSW+19a], ﬁne-tuning with reinforcement learning, or add'
+  2. [gpt3.pdf] 'the few-shot setting. The zero-shot result already outperforms the ﬁne-tuned T5-11B by\n14.2%, and also outperforms a ver'
+  3. [gpt3.pdf] '100), (b) “one-shot learning”,\nwhere we allow only one demonstration, and (c) “zero-shot” learning, where no demonstrati'
+============================================================
+QUESTION: What is a residual learning framework?   (expected: resnet.pdf)
+BM25  precision@3: 3/3
+  1. [resnet.pdf] 'Deep Residual Learning for Image Recognition\nKaiming He Xiangyu Zhang Shaoqing Ren Jian Sun\nMicrosoft Research\n{kahe, v-'
+  2. [resnet.pdf] 'of this constructed solution indicates\nthat a deeper model should produce no higher training error\nthan its shallower co'
+  3. [resnet.pdf] 'gating functions [15].\nThese gates are data-dependent and have parameters, in\ncontrast to our identity shortcuts that ar'
+DENSE precision@3: 3/3
+  1. [resnet.pdf] 'gating functions [15].\nThese gates are data-dependent and have parameters, in\ncontrast to our identity shortcuts that ar'
+  2. [resnet.pdf] 'of this constructed solution indicates\nthat a deeper model should produce no higher training error\nthan its shallower co'
+  3. [resnet.pdf] 'Deep Residual Learning for Image Recognition\nKaiming He Xiangyu Zhang Shaoqing Ren Jian Sun\nMicrosoft Research\n{kahe, v-'
+============================================================
+QUESTION: What is the degradation problem in deep networks?   (expected: resnet.pdf)
+BM25  precision@3: 3/3
+  1. [resnet.pdf] 'a question arises: Is\nlearning better networks as easy as stacking more layers?\nAn obstacle to answering this question w'
+  2. [resnet.pdf] '“shortcut connections” (Fig. 2).\nShortcut connections [2, 34, 49] are those skipping one or\nmore layers. In our case, th'
+  3. [resnet.pdf] 'backward signals vanish. In\nfact, the 34-layer plain net is still able to achieve compet-\nitive accuracy (Table 3), sugg'
+DENSE precision@3: 3/3
+  1. [resnet.pdf] 'a question arises: Is\nlearning better networks as easy as stacking more layers?\nAn obstacle to answering this question w'
+  2. [resnet.pdf] '“shortcut connections” (Fig. 2).\nShortcut connections [2, 34, 49] are those skipping one or\nmore layers. In our case, th'
+  3. [resnet.pdf] 'of this constructed solution indicates\nthat a deeper model should produce no higher training error\nthan its shallower co'
+============================================================
+OVERALL BM25  precision@3: 27/30 = 0.90
+OVERALL DENSE precision@3: 29/30 = 0.97
