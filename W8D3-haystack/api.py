@@ -1,6 +1,7 @@
+"""BM25 search API over five arXiv papers, built with Haystack and FastAPI."""
 from pathlib import Path
 from urllib.request import Request, urlopen
-from fastapi import FastAPI
+from fastapi import FastAPI, Query
 from haystack import Pipeline
 from haystack.components.converters import PyPDFToDocument
 from haystack.components.preprocessors import DocumentCleaner, DocumentSplitter
@@ -16,14 +17,16 @@ PAPERS = {
     "resnet": "1512.03385",
 }
 
+# Download any paper that is not already saved locally
 data = Path(__file__).parent / "data"
 data.mkdir(exist_ok=True)
 for name, arxiv_id in PAPERS.items():
     path = data / f"{name}.pdf"
     if not path.exists():
         request = Request(f"https://arxiv.org/pdf/{arxiv_id}", headers={"User-Agent": "Mozilla/5.0"})
-        path.write_bytes(urlopen(request).read())
+        path.write_bytes(urlopen(request, timeout=30).read())
 
+# Index the PDFs: convert, clean, split into chunks, store in memory
 store = InMemoryDocumentStore()
 indexing = Pipeline()
 indexing.add_component("converter", PyPDFToDocument())
@@ -41,11 +44,13 @@ app = FastAPI(title="Haystack BM25 API")
 
 @app.get("/")
 def health():
+    """Return the API status and the number of indexed chunks."""
     return {"status": "ok", "chunks": store.count_documents()}
 
 
 @app.get("/search")
-def search(q: str):
+def search(q: str = Query(..., min_length=1)):
+    """Return the top 3 chunks that match the query."""
     docs = retriever.run(query=q)["documents"]
     return [
         {"source": Path(d.meta.get("file_path", "?")).name, "score": d.score, "text": d.content[:300]}
