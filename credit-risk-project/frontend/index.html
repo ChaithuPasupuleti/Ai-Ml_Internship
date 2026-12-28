@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>FinWise Lending - Risk Band</title>
+  <script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+  <style>
+    body { font-family: Arial; max-width: 420px; margin: 40px auto; }
+    select { width: 100%; padding: 8px; }
+    .band { color: white; padding: 20px; border-radius: 8px; text-align: center; font-size: 28px; }
+    .Low { background: #2e7d32; }
+    .Medium { background: #ef6c00; }
+    .High { background: #c62828; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="scores.js"></script>
+  <script>
+    const h = React.createElement;
+
+    function App() {
+      const [index, setIndex] = React.useState(0);
+      const a = window.SCORES[index];
+      return h("div", null,
+        h("h2", null, "FinWise Lending: Credit Risk"),
+        h("select", { value: index, onChange: e => setIndex(Number(e.target.value)) },
+          window.SCORES.map((r, i) => h("option", { key: r.id, value: i }, r.id))),
+        h("p", null, "CIBIL score: " + a.cibil),
+        h("p", null, "Monthly income: ₹" + a.income.toLocaleString("en-IN")),
+        h("p", null, "Loan amount: ₹" + a.loan.toLocaleString("en-IN")),
+        h("div", { className: "band " + a.band }, a.band + " risk"),
+        h("p", null, "Risk score: " + a.score + "%"),
+        h("p", null, "Bands: Low below 33%, Medium 33% to 66%, High 66% and above.")
+      );
+    }
+
+    ReactDOM.createRoot(document.getElementById("root")).render(h(App));
+  </script>
+</body>
+</html>
