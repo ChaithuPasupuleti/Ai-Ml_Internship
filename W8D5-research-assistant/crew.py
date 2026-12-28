@@ -29,8 +29,11 @@ def run_crew(question: str, contexts: list[str]) -> str:
         agent=researcher,
     )
     write_task = Task(
-        description=f"Using the facts, answer this question: {question}",
-        expected_output="An answer of one to three sentences",
+        description=(
+            f"Using the facts, answer this question: {question} "
+            "Repeat only what the facts say. Add no other details."
+        ),
+        expected_output="Exactly one short sentence",
         agent=writer,
         context=[research_task],
     )
