@@ -1,0 +1,24 @@
+Here are the 5 facts about how AI is used in loan approval in India, including the EMI example provided:
+
+- **Faster Loan Decisions**: AI-driven loan decisions are 50% faster, according to an article from The Economic Times. This improvement is attributed to the digitization of the loan application process and the use of AI for faster document verification and risk assessment.
+- **AI in Underwriting**: AI is transforming the underwriting process, which is a bottleneck in India's loan application process. AI is helping to address fragmented data and inconsistent decision-making, making the process more efficient.
+- **Digital Applications**: AI is facilitating faster loan approvals through digital applications. Applicants can now apply online, and AI verifies their documents, which speeds up the process.
+- **Advanced Risk Assessment**: AI systems use advanced data analysis and machine learning to assess borrower risk more accurately and rapidly. They can utilize both conventional and alternative data sources to make more informed decisions.
+- **Reduced Paperwork**: The use of AI in loan approval has reduced the need for extensive paperwork, making the process more streamlined and convenient for borrowers.
+
+**Example of EMI Calculation**:
+The EMI (Equated Monthly Installment) for a loan of Rs. 500,000 with an annual interest rate of 10% (monthly interest rate = 0.10/12 = 0.008333) over a period of 60 months is approximately Rs. 10623.52.
+
+Sources:
+1. 
+2. 
+3. 
+4. 
+5. 
+
+Sources returned by the search:
+https://www.icici.bank.in/personal-banking/blogs/loan/personal-loan/artificial-intelligence-in-loan-assessment-how-does-it-work
+https://economictimes.indiatimes.com/industry/banking/finance/what-50-faster-ai-driven-loan-decisions-mean-for-indias-lending-sector/articleshow/129822012.cms
+https://www.finbrosfinance.com/resources/ai-in-finance-2026-how-artificial-intelligence-is-changing-banking-loans-and-digital-payments-in-india
+https://www.ltfinance.com/blog/ai-lab/ai-loans
+https://rsisinternational.org/journals/ijrias/uploads/vol11-iss8-pg231-236-202608_pdf.pdf
