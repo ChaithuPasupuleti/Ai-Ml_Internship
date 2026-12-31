@@ -1,0 +1,8 @@
+In India, AI is revolutionizing loan approval processes, making them 50% faster. AI-driven systems automate document verification and use machine learning to assess repayment capacity swiftly. By leveraging advanced data analysis and machine learning, AI evaluates borrower risk more accurately and rapidly, integrating both conventional and alternative data sources. This technology not only enhances efficiency but also ensures quicker loan decisions for borrowers, provided they meet lender criteria.
+
+Search sources:
+https://economictimes.indiatimes.com/industry/banking/finance/what-50-faster-ai-driven-loan-decisions-mean-for-indias-lending-sector/articleshow/129822012.cms
+https://www.ndtvprofit.com/business/is-ai-running-loan-approvals-at-indian-banks-rbi-s-survey-offers-clues-12530997
+https://www.finbrosfinance.com/resources/ai-in-finance-2026-how-artificial-intelligence-is-changing-banking-loans-and-digital-payments-in-india
+https://www.ltfinance.com/blog/ai-lab/ai-loans
+https://rsisinternational.org/journals/ijrias/uploads/vol11-iss8-pg231-236-202608_pdf.pdf
